@@ -4,13 +4,18 @@ build-backend = "maturin"
 
 [project]
 name = "py-perf-event"
-requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
 classifiers = [
     "Programming Language :: Rust",
     "Programming Language :: Python :: Implementation :: CPython",
     "Programming Language :: Python :: Implementation :: PyPy",
 ]
 dynamic = ["version"]
+
+[project.urls]
+Homepage = "https://github.com/pythonspeed/py-perf-event"
 
 [tool.maturin]
 features = ["pyo3/extension-module"]
