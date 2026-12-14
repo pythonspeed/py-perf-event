@@ -185,7 +185,7 @@ fn measure(
 }
 
 /// Get CPU performance counters on Linux.
-#[pymodule]
+#[pymodule(gil_used = false)]
 fn _lib(_py: Python, m: &Bound<PyModule>) -> PyResult<()> {
     m.add_class::<CacheId>()?;
     m.add_class::<CacheOp>()?;
