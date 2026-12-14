@@ -1,6 +1,6 @@
 [package]
 name = "py-perf-event"
-version = "0.3.1"
+version = "0.3.2"
 edition = "2024"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
@@ -10,5 +10,5 @@ crate-type = ["cdylib"]
 
 [dependencies]
 perf-event2 = "0.7.2"
-pyo3 = {version = "0.28", features = ["abi3", "abi3-py310"]}
+pyo3 = {version = "0.30", features = ["abi3", "abi3-py311"]}
 
