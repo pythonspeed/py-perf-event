@@ -23,16 +23,17 @@ jobs:
     strategy:
       matrix:
         target: [x86_64, aarch64]
+        python: ["3.11", "3.14t", "3.15t"]
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
         with:
-          python-version: '3.11'
+          python-version: ${{ matrix.python }}
       - name: Build wheels
         uses: PyO3/maturin-action@v1
         with:
           target: ${{ matrix.target }}
-          args: --release --out dist -i python3.11
+          args: --release --out dist
           sccache: 'true'
           manylinux: auto
       - name: Upload wheels

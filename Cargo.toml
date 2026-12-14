@@ -10,5 +10,5 @@ crate-type = ["cdylib"]
 
 [dependencies]
 perf-event2 = "0.7.2"
-pyo3 = {version = "0.30", features = ["abi3", "abi3-py311"]}
+pyo3 = {version = "0.30", features = ["abi3", "abi3t"]}
 
